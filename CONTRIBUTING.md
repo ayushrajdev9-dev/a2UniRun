@@ -1,4 +1,4 @@
-# Contributing to unirun
+# Contributing to a2UniRun
 
 1. Fork and clone the repository.
 2. Run `go test -race -v ./...`.

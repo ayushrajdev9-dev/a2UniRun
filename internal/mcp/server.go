@@ -5,9 +5,9 @@ import (
 	"encoding/json"
 	"io"
 
-	"github.com/ayushrajdev9-dev/unirun/internal/binfmt"
-	"github.com/ayushrajdev9-dev/unirun/internal/host"
-	"github.com/ayushrajdev9-dev/unirun/internal/planner"
+	"github.com/ayushrajdev9-dev/a2UniRun/internal/binfmt"
+	"github.com/ayushrajdev9-dev/a2UniRun/internal/host"
+	"github.com/ayushrajdev9-dev/a2UniRun/internal/planner"
 )
 
 type rpcRequest struct {
@@ -67,7 +67,7 @@ func Handle(req rpcRequest) (rpcResponse, bool) {
 			Result: map[string]any{
 				"protocolVersion": "2024-11-05",
 				"capabilities":    map[string]any{"tools": map[string]any{}},
-				"serverInfo":      map[string]string{"name": "unirun", "version": "0.1.0"},
+				"serverInfo":      map[string]string{"name": "a2UniRun", "version": "0.1.0"},
 			},
 		}, true
 	case "notifications/initialized":

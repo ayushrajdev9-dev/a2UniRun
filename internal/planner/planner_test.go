@@ -3,8 +3,8 @@ package planner
 import (
 	"testing"
 
-	"github.com/ayushrajdev9-dev/unirun/internal/binfmt"
-	"github.com/ayushrajdev9-dev/unirun/internal/host"
+	"github.com/ayushrajdev9-dev/a2UniRun/internal/binfmt"
+	"github.com/ayushrajdev9-dev/a2UniRun/internal/host"
 )
 
 func TestBuildPlanRoutes(t *testing.T) {

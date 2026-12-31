@@ -22,6 +22,6 @@ jobs:
             arch="${target#*/}"
             ext=""
             [ "$os" = "windows" ] && ext=".exe"
-            GOOS="$os" GOARCH="$arch" go build -o "dist/unirun-${os}-${arch}${ext}" ./cmd/unirun
+            GOOS="$os" GOARCH="$arch" go build -o "dist/a2unirun-${os}-${arch}${ext}" ./cmd/a2unirun
           done
           ls -lh dist/

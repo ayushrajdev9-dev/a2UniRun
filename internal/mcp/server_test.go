@@ -16,7 +16,7 @@ func TestMCPServe(t *testing.T) {
 	if err := Serve(strings.NewReader(in), &out); err != nil {
 		t.Fatal(err)
 	}
-	if !strings.Contains(out.String(), "unirun") || !strings.Contains(out.String(), "linux/amd64") {
+	if !strings.Contains(out.String(), "a2UniRun") || !strings.Contains(out.String(), "linux/amd64") {
 		t.Fatalf("unexpected MCP output: %s", out.String())
 	}
 }

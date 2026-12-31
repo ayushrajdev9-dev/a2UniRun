@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ayushrajdev9-dev/unirun/internal/binfmt"
-	"github.com/ayushrajdev9-dev/unirun/internal/host"
+	"github.com/ayushrajdev9-dev/a2UniRun/internal/binfmt"
+	"github.com/ayushrajdev9-dev/a2UniRun/internal/host"
 )
 
-// Plan describes how unirun intends to execute a target binary on the current host.
+// Plan describes how a2unirun intends to execute a target binary on the current host.
 type Plan struct {
 	Target     binfmt.Info `json:"target"`
 	HostOS     string      `json:"host_os"`
@@ -167,7 +167,7 @@ func planOnLinux(p Plan, prof host.Profile, t binfmt.Info, args []string) Plan {
 		p.Backend, p.Strategy = "darling", "translation"
 		p.InstallCmd = "Install Darling (https://www.darlinghq.org/) for Mach-O CLI binaries on Linux"
 		p.Reason = "Darling is not installed; full macOS VMs are only licensed on Apple hardware."
-		p.Notes = []string{"unirun never ships proprietary OS images or bypasses licensing."}
+		p.Notes = []string{"a2unirun never ships proprietary OS images or bypasses licensing."}
 		return p
 	}
 	return p
